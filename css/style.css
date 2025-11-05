@@ -1,0 +1,101 @@
+    /* Sunny Dundrum Bites - style.css */
+/* Author: [Adrian Tudor] */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff8e7;
+  color: #333;
+}
+
+header {
+  font-family: Georgia, sans-serif;
+  background-color: #ff9933;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header img {
+  width: 100px;
+}
+
+nav {
+  background-color: #663300;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffcc66;
+}
+
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+footer {
+  background-color: #ff9933;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.hero {
+  text-align: center;
+}
+
+/* ======= MENU PAGE ITEMS ======= */
+/* Each dish box has a light shadow and rounded corners */
+.menu-item {
+  display: inline-block;
+  width: 30%;
+  margin: 1%;
+  text-align: center;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* ======= GALLERY PAGE ======= */
+/* Sets consistent image size and spacing in the gallery */
+.gallery img {
+  width: 30%;
+  margin: 1%;
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Button colors and hover effect */
+form button {
+  background-color: #ff9933;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+form button:hover {
+  background-color: #cc7a00;
+}
